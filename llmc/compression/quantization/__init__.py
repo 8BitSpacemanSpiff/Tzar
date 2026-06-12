@@ -1,6 +1,7 @@
 from .adadim import AdaDim
 from .awq import Awq
 from .base_blockwise_quantization import BaseBlockwiseQuantization
+from .casr import CASR
 from .dgq import DGQ
 from .gptq import GPTQ
 from .hqq import HQQ
